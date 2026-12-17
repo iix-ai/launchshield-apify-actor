@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "launchshield-site-auditor",
+  "title": "LaunchShield 25-Point Security, Payment & AI GEO Auditor",
+  "description": "Batch-audit up to 100 websites across 25 deterministic checks: exposed .env/.git secrets, CSP/HSTS headers, Stripe/Creem merchant approval (/privacy, /terms, /refund), EU EAA/WCAG accessibility, and AI Search GEO (/llms.txt). Zero LLM cost.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

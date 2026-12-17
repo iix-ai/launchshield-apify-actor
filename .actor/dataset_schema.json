@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "url": { "type": "string", "title": "Target URL" },
+      "httpStatus": { "type": "integer", "title": "HTTP Status" },
+      "score": { "type": "integer", "title": "Score (0-100)" },
+      "grade": { "type": "string", "title": "Grade" },
+      "passCount": { "type": "integer", "title": "PASS" },
+      "warnCount": { "type": "integer", "title": "WARN" },
+      "failCount": { "type": "integer", "title": "FAIL" },
+      "failedChecks": { "type": "array", "title": "Failed Checks" },
+      "interactiveReport": { "type": "string", "title": "Interactive Report URL" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Audited Websites",
+      "transformation": {
+        "fields": ["url", "score", "grade", "passCount", "warnCount", "failCount", "interactiveReport"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": { "label": "URL", "format": "link" },
+          "score": { "label": "Score", "format": "number" },
+          "grade": { "label": "Grade", "format": "text" },
+          "passCount": { "label": "PASS", "format": "number" },
+          "warnCount": { "label": "WARN", "format": "number" },
+          "failCount": { "label": "FAIL", "format": "number" },
+          "interactiveReport": { "label": "Report", "format": "link" }
+        }
+      }
+    }
+  }
+}

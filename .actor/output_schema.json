@@ -1,0 +1,13 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "LaunchShield 25-Point Pre-Launch Audit Output",
+  "description": "Structured 25-point security, Stripe/Creem approval, EAA accessibility, and AI Search GEO (/llms.txt) audit results.",
+  "properties": {
+    "auditResults": {
+      "type": "string",
+      "title": "Website Audit Results Dataset",
+      "description": "Dataset containing score (0-100), grade (A-F), pass/warn/fail counts, failed check IDs, and interactive report links for each audited URL.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

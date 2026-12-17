@@ -1,0 +1,28 @@
+{
+  "title": "LaunchShield Batch Site Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs to Audit",
+      "type": "array",
+      "description": "List of public website URLs (1 to 100) to audit across 25 deterministic security, legal/payment approval, EAA accessibility, and AI Search GEO (/llms.txt) checks.",
+      "editor": "stringList",
+      "default": [
+        "https://audit.ii-x.com",
+        "https://einvoice.ii-x.com"
+      ]
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrent Audits",
+      "type": "integer",
+      "description": "Number of websites audited concurrently (1-10).",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 10
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}
